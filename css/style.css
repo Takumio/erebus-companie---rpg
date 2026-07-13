@@ -1,0 +1,697 @@
+/* ===================================================== */
+/* ÉREBUS PHARMACEUTICALS */
+/* style.css - PARTE 1 */
+/* ===================================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===================== */
+/* VARIÁVEIS */
+/* ===================== */
+
+:root{
+
+    --azul:#0B5ED7;
+    --azulEscuro:#053B87;
+    --azulClaro:#5DA9FF;
+
+    --branco:#FFFFFF;
+
+    --cinza:#F3F8FD;
+
+    --cinza2:#E8EEF5;
+
+    --texto:#2B3442;
+
+    --sombra:0px 10px 30px rgba(0,0,0,.12);
+
+    --transicao:.35s;
+
+}
+
+/* ===================== */
+/* RESET */
+/* ===================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--cinza);
+
+    color:var(--texto);
+
+    overflow-x:hidden;
+
+}
+
+/* ===================== */
+/* CONTAINER */
+/* ===================== */
+
+.container{
+
+    width:90%;
+    max-width:1400px;
+
+    margin:auto;
+
+}
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+
+header{
+
+    width:100%;
+
+    background:white;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    box-shadow:0 3px 20px rgba(0,0,0,.08);
+
+}
+
+header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:90px;
+
+}
+
+/* ===================== */
+/* LOGO */
+/* ===================== */
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.logo-area img{
+
+    width:70px;
+
+    cursor:pointer;
+
+    transition:var(--transicao);
+
+}
+
+.logo-area img:hover{
+
+    transform:scale(1.08);
+
+}
+
+.logo-area h1{
+
+    color:var(--azulEscuro);
+
+    font-size:32px;
+
+    letter-spacing:2px;
+
+}
+
+.logo-area span{
+
+    color:#666;
+
+    font-size:13px;
+
+    letter-spacing:4px;
+
+}
+
+/* ===================== */
+/* MENU */
+/* ===================== */
+
+nav{
+
+    display:flex;
+
+    gap:40px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:var(--azulEscuro);
+
+    font-weight:600;
+
+    transition:var(--transicao);
+
+    position:relative;
+
+}
+
+nav a::after{
+
+    content:"";
+
+    width:0;
+
+    height:3px;
+
+    background:var(--azul);
+
+    position:absolute;
+
+    bottom:-8px;
+
+    left:0;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:var(--azul);
+
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+/* ===================== */
+/* BANNER */
+/* ===================== */
+
+.banner{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+.banner img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+    90deg,
+    rgba(5,33,76,.92),
+    rgba(5,33,76,.55),
+    rgba(5,33,76,.15)
+    );
+
+}
+
+/* ===================== */
+/* TEXTO DO BANNER */
+/* ===================== */
+
+.banner-content{
+
+    position:absolute;
+
+    left:8%;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:650px;
+
+    color:white;
+
+    z-index:5;
+
+}
+
+.banner-content h2{
+
+    font-size:68px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.banner-content p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ===================== */
+/* BOTÕES */
+/* ===================== */
+
+button{
+
+    padding:18px 40px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--azul);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:var(--transicao);
+
+    box-shadow:0 10px 25px rgba(11,94,215,.35);
+
+}
+
+button:hover{
+
+    background:var(--azulEscuro);
+
+    transform:translateY(-4px);
+
+}
+
+/* ===================================================== */
+/* STYLE.CSS - PARTE 2 */
+/* ESPECIALIDADES */
+/* SOBRE */
+/* NÚMEROS */
+/* LABORATÓRIO */
+/* VALORES */
+/* ===================================================== */
+
+
+/* ========================= */
+/* ESPECIALIDADES */
+/* ========================= */
+
+.especialidades{
+
+    padding:120px 8%;
+
+    background:#ffffff;
+
+}
+
+.especialidades h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    color:var(--azulEscuro);
+
+    margin-bottom:70px;
+
+}
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:360px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:var(--sombra);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:var(--azulEscuro);
+
+    font-size:28px;
+
+}
+
+.card p{
+
+    padding:20px 30px 35px;
+
+    text-align:center;
+
+    line-height:1.8;
+
+    color:#666;
+
+}
+
+/* ========================= */
+/* SOBRE */
+/* ========================= */
+
+.sobre{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:70px;
+
+    padding:120px 8%;
+
+    background:var(--cinza);
+
+}
+
+.sobre .texto{
+
+    flex:1;
+
+}
+
+.sobre h2{
+
+    font-size:45px;
+
+    color:var(--azulEscuro);
+
+    margin-bottom:30px;
+
+}
+
+.sobre p{
+
+    font-size:18px;
+
+    line-height:2;
+
+    margin-bottom:20px;
+
+    color:#444;
+
+}
+
+.sobre img{
+
+    width:500px;
+
+    border-radius:18px;
+
+    box-shadow:var(--sombra);
+
+}
+
+/* ========================= */
+/* NÚMEROS */
+/* ========================= */
+
+.numeros{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    background:linear-gradient(
+        90deg,
+        var(--azulEscuro),
+        var(--azul)
+    );
+
+    color:white;
+
+    padding:90px 30px;
+
+}
+
+.numeros div{
+
+    text-align:center;
+
+}
+
+.numeros h1{
+
+    font-size:58px;
+
+    margin-bottom:15px;
+
+}
+
+.numeros span{
+
+    font-size:18px;
+
+    opacity:.9;
+
+}
+
+/* ========================= */
+/* LABORATÓRIO */
+/* ========================= */
+
+.laboratorio{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:80px;
+
+    padding:120px 8%;
+
+    background:white;
+
+}
+
+.laboratorio .imagem{
+
+    flex:1;
+
+}
+
+.laboratorio img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:var(--sombra);
+
+}
+
+.laboratorio .texto{
+
+    flex:1;
+
+}
+
+.laboratorio h2{
+
+    font-size:44px;
+
+    color:var(--azulEscuro);
+
+    margin-bottom:30px;
+
+}
+
+.laboratorio p{
+
+    font-size:18px;
+
+    color:#555;
+
+    line-height:2;
+
+    margin-bottom:35px;
+
+}
+
+/* ========================= */
+/* VALORES */
+/* ========================= */
+
+.valores{
+
+    background:var(--cinza);
+
+    padding:120px 8%;
+
+}
+
+.valores h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    color:var(--azulEscuro);
+
+    margin-bottom:70px;
+
+}
+
+.valores .cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.valores .card{
+
+    width:330px;
+
+    text-align:center;
+
+    padding:45px;
+
+    border-radius:18px;
+
+    background:white;
+
+    transition:.4s;
+
+}
+
+.valores .card:hover{
+
+    background:var(--azul);
+
+    color:white;
+
+}
+
+.valores .card:hover h3{
+
+    color:white;
+
+}
+
+.valores .card:hover p{
+
+    color:white;
+
+}
+
+.valores h3{
+
+    margin-bottom:20px;
+
+    color:var(--azulEscuro);
+
+    font-size:28px;
+
+}
+
+.valores p{
+
+    line-height:1.8;
+
+    color:#666;
+
+}
